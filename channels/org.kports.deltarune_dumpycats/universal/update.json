@@ -1,10 +1,10 @@
 {
   "application_id": "org.kports.deltarune_dumpycats",
-  "version_code": 35,
+  "version_code": 36,
   "version": "1.0-ikports",
-  "size": 994130615,
-  "sha256": "607d8f1da1dd973313107f087964b6f125f2088af58bba69d47d80ee1de4975c",
-  "apk": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v35/IK-ports-DumpyCats-v35-universal.apk",
+  "size": 994134711,
+  "sha256": "a6f180c1fcbcd1fc31238e251e1392efee1fb5da2f17773f4a9415c680741a53",
+  "apk": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v36/IK-ports-DumpyCats-v36-universal.apk",
   "certificate_sha256": "7796e1374ce424d328d51cd7efab2fb4102cc40a2ab2e0fad526a71321c08921",
   "abis": [
     "arm64-v8a",
@@ -12,20 +12,27 @@
   ],
   "deltas": [
     {
+      "from_version_code": 35,
+      "from_sha256": "607d8f1da1dd973313107f087964b6f125f2088af58bba69d47d80ee1de4975c",
+      "size": 104521132,
+      "sha256": "da521b63098a214f3647d756515fe4d17d59b06f81bf8c8b822d5ca8df4875d9",
+      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v36/from-35-to-36.kpd"
+    },
+    {
       "from_version_code": 34,
       "from_sha256": "3fb2aa4aaea1754e621726e6176e5037915adb1494769432b5ebcd328702869a",
-      "size": 428266,
-      "sha256": "cd24b5a7ec48997711e7d84d41ad7f97ca3b62410950dd5e207640980645a1c6",
-      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v35/from-34-to-35.kpd"
+      "size": 104521132,
+      "sha256": "b6cc3db1aae91875234715c31a29ed3a0fd6c4001b191a0021b0446cb1ea13b9",
+      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v36/from-34-to-36.kpd"
     },
     {
       "from_version_code": 33,
       "from_sha256": "650d48b20550d1a3ad24e0d7778a0738ef03ba965f500cd8ecaadcd7596c1a73",
-      "size": 428266,
-      "sha256": "cd24b5a7ec48997711e7d84d41ad7f97ca3b62410950dd5e207640980645a1c6",
-      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v35/from-33-to-35.kpd"
+      "size": 104521132,
+      "sha256": "b6cc3db1aae91875234715c31a29ed3a0fd6c4001b191a0021b0446cb1ea13b9",
+      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v36/from-33-to-36.kpd"
     }
   ],
-  "content_host": "c1ae62f4c0ef0299e48a121a5af29ab08ece719817e33fe8dcc83c3db8d96584",
+  "content_host": "7b9213ad7de1cc9d9d739729fdc5f3aed4518a4be4e9f8c63c7a1233147a14a9",
   "patch_only": true
 }
