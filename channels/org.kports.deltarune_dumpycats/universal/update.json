@@ -1,10 +1,10 @@
 {
   "application_id": "org.kports.deltarune_dumpycats",
-  "version_code": 43,
+  "version_code": 45,
   "version": "1.0-ikports",
   "size": 1024988012,
-  "sha256": "d3f7b073df4462ea654f0a2122d82bc411904cbaa60a622e1ee8833575491f8a",
-  "apk": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v43/IK-ports-DumpyCats-v43-universal.apk",
+  "sha256": "292ec14621ae141521a91495200016d792c7b6c64732b83ad259250855fc48d6",
+  "apk": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v45/IK-ports-DumpyCats-v45-universal.apk",
   "certificate_sha256": "7796e1374ce424d328d51cd7efab2fb4102cc40a2ab2e0fad526a71321c08921",
   "abis": [
     "arm64-v8a",
@@ -12,34 +12,48 @@
   ],
   "deltas": [
     {
+      "from_version_code": 44,
+      "from_sha256": "356524873d9d3afe37ea5e0a1acfb190370dc08d9a28b8dd9ef574c62c805c22",
+      "size": 730035,
+      "sha256": "4a410e00e7ace00db3b8b1d54be8fa8541737054107db642454d14a22e73fa1c",
+      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v45/from-44-to-45.kpd"
+    },
+    {
+      "from_version_code": 43,
+      "from_sha256": "d3f7b073df4462ea654f0a2122d82bc411904cbaa60a622e1ee8833575491f8a",
+      "size": 730035,
+      "sha256": "8c93de021665bb60dfdba9f11778f70f13688383715ec5f32bb33699590801eb",
+      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v45/from-43-to-45.kpd"
+    },
+    {
       "from_version_code": 39,
       "from_sha256": "81c81e4fe33e6e175cde8dbad9240c7726917c04c3fa16a1e49ad79e62d379cd",
       "size": 31031492,
-      "sha256": "1c71b50a52a35dd8c44c52f48d69671e329e9bb48b24aacd467e641b7675aeb5",
-      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v43/from-39-to-43.kpd"
+      "sha256": "4acaa7d0702ca219dc2b8f9f13649eb4fd6a3a388227f661b9829be2a187006a",
+      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v45/from-39-to-45.kpd"
     },
     {
       "from_version_code": 38,
       "from_sha256": "1c407ed081bd221b4dadd22aa465008a06ecbeec1eed4edb856b63850d35dc11",
       "size": 165151743,
-      "sha256": "38d409db456c71945bd17f3d894a87ea0027730841eae6dab82dc22541d20890",
-      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v43/from-38-to-43.kpd"
+      "sha256": "728c5af5cfc7904d6efc5bd79aa14124c392b2cfffda4b94f0843f30301f714a",
+      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v45/from-38-to-45.kpd"
     },
     {
       "from_version_code": 37,
       "from_sha256": "e283da08019a74ca8aec8084caedf03c12a007fcd1d03afa7d7ceb3e61b4fbd6",
       "size": 165151743,
-      "sha256": "a49ad865a5d11d91e8d8273682c8659acac8a5c2a680603b595f5ad52619bf2a",
-      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v43/from-37-to-43.kpd"
+      "sha256": "4cb86df2fb3d885d62c279305e66d45e02033da57172ac348ec869c4eaf96f28",
+      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v45/from-37-to-45.kpd"
     },
     {
       "from_version_code": 36,
       "from_sha256": "a6f180c1fcbcd1fc31238e251e1392efee1fb5da2f17773f4a9415c680741a53",
       "size": 165229146,
-      "sha256": "e62b8ef952741a873eb9576c35468ef826a36a41998d7d741b998df5dcfb1612",
-      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v43/from-36-to-43.kpd"
+      "sha256": "110ac5eb97f0db814b1f8b673fc8a262239ca3bfda07f98fa38d09cba1161d92",
+      "url": "https://github.com/IK-ports/updates/releases/download/org.kports.deltarune_dumpycats-universal-v45/from-36-to-45.kpd"
     }
   ],
-  "content_host": "79965972fed003ba96895ba1cd00b84fa06c061ff3c4fddf7cbd29ee1975fbfc",
+  "content_host": "39780e11b1a020deca3877a562af4ea8f4c6f42684e50588114f4f7bd8deaeb2",
   "patch_only": true
 }
